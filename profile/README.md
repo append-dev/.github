@@ -2,4 +2,4 @@
 
 **Tools for building software with AI agents.**
 
-Append makes Plugate, the workspace where your agents run side by side and spend fewer tokens, and the small tools that grew from it: [Tilldone](https://github.com/append-dev/tilldone) keeps your Mac awake till your agents are done, and [Copytrail](https://github.com/append-dev/copytrail) keeps everything you copy, readable by your agents with the secrets hidden.
+We write software with AI agents every day, and build the tools that make it faster and cheaper: fewer tokens, less waiting, more shipped.
